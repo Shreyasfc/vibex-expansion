@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VibeX Expansion — Resources</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .tag-list { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .tag-pill {
+      background: var(--accent-yellow);
+      border: 2px solid var(--brown);
+      border-radius: 999px;
+      padding: 0.25rem 0.9rem;
+      font-family: "Nunito", sans-serif;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+    }
+    .dur-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 3px solid var(--brown);
+    }
+    .dur-table th {
+      background: var(--purple-dark);
+      color: var(--white);
+      font-family: "Fredoka One", cursive;
+      font-size: 1rem;
+      padding: 0.6rem 1rem;
+      text-align: left;
+    }
+    .dur-table td {
+      padding: 0.55rem 1rem;
+      font-size: 0.95rem;
+      border-top: 2px solid var(--brown);
+      background: var(--card-bg);
+    }
+    .dur-table tr:last-child td {
+      background: var(--accent-yellow);
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body>
+
+<div id="header-mount"></div>
+
+<main>
+  <div class="section-title">&#x1F4E6; Resource Page</div>
+  <div class="card-grid">
+
+    <div class="card">
+      <div class="card-icon">&#x1F4BB;</div>
+      <div class="card-body">
+        <h3>Source Code</h3>
+        <p>The source code of the website and the game can be found on GitHub.</p>
+        <a href="https://github.com/krishna3960/EducationTechnology" target="_blank" class="btn" style="margin-top:1rem; display:inline-block;">&#x1F4C2; View Repository</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">&#x1F3AF;</div>
+      <div class="card-body">
+        <h3>Recommended Audience</h3>
+        <div class="tag-list">
+          <span class="tag-pill">University Students</span>
+          <span class="tag-pill">AI Literacy Workshops</span>
+          <span class="tag-pill">Sustainability Courses</span>
+          <span class="tag-pill">Digital Ethics Courses</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">&#x23F1;&#xFE0F;</div>
+      <div class="card-body">
+        <h3>Recommended Session Duration</h3>
+        <p style="margin-top:0.5rem; font-size:1rem;">Total session: <strong>30–45 min</strong></p>
+        <p style="font-size:0.95rem; margin-top:0.3rem;">Gameplay: <strong>10–15 min</strong>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">&#x1F465;</div>
+      <div class="card-body">
+        <h3>Recommended Group Size</h3>
+        <div class="tag-list">
+          <span class="tag-pill">Individual play</span>
+          <span class="tag-pill">Small groups of 2&#x2013;4</span>
+          <span class="tag-pill">Classroom of 10&#x2013;30</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">&#x1F4C4;</div>
+      <div class="card-body">
+        <h3>Educator's Guide</h3>
+        <p>For full classroom setup instructions, session flow, discussion topics, learning outcomes, and facilitation guidance, download our official Educator's Guide.</p>
+        <a href="DIETSetup.pdf" target="_blank" class="btn purple" style="margin-top:1rem; display:inline-block;">&#x2B07;&#xFE0F; Download Educator's Guide (PDF)</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div id="footer-mount"></div>
+
+<script src="shared.js"></script>
+<script>
+  document.getElementById("header-mount").innerHTML = buildHeader(
+    "nav-resources",
+    "Explore our <span>resources</span> &#x2014; teaching guides, source code, and everything you need to bring <span>VibeX</span> into the classroom! &#x1F4DA;"
+  );
+  document.getElementById("footer-mount").innerHTML = buildFooter();
+</script>
+</body>
+</html>

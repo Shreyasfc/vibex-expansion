@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VibeX Expansion — Tool</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="header-mount"></div>
+
+<main>
+  <div class="section-title">🛠️ Tool Page</div>
+  <div class="card-grid">
+
+    <div class="card">
+      <div class="card-icon">▶️</div>
+      <div class="card-body">
+        <h3>Access & Setup</h3>
+        <p>This game is designed for laptop and desktop use and is not optimized for phones or tablets. For the best experience, we recommend playing with a mouse.</p>
+        <a href="https://krishna3960.github.io/EducationTechnology/" target="_blank" class="btn" style="margin-top:1rem; display:inline-block;">🎮 Play VibeX Expansion</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🎬</div>
+      <div class="card-body">
+        <h3>Demo Video</h3>
+        <p>A short demo video (max 5 min) illustrating the interface and how to interact with the game will be available here soon.</p>
+        <div class="placeholder" style="margin-top:1rem;">
+          <div class="ph-icon">🎥</div>
+          Demo video coming soon
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div id="footer-mount"></div>
+
+<script src="shared.js"></script>
+<script>
+  document.getElementById('header-mount').innerHTML = buildHeader(
+    'nav-tool',
+    'Ready to play? <span>Launch the game</span> and start making decisions that shape the future of <span>AI infrastructure</span>! 🕹️'
+  );
+  document.getElementById('footer-mount').innerHTML = buildFooter();
+</script>
+</body>
+</html>
