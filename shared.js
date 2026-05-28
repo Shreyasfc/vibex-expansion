@@ -82,7 +82,7 @@ const PAGES = [
   { href: 'faq.html',       label: 'FAQ',       id: 'nav-faq' },
 ];
 
-const PLAY_LINK = `<a href="https://krishna3960.github.io/EducationTechnology/" target="_blank" class="nav-play">🎮 Play</a>`;
+const PLAY_LINK = `<a href="https://krishna3960.github.io/EducationTechnology/play/" target="_blank" class="nav-play">🎮 Play</a>`;
 
 function buildHeader(activeId, bubbleText) {
   const navLinks = PAGES.map(p =>
